@@ -110,7 +110,7 @@ const Footer = () => {
             <p className="text-[0.85em]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
             </p>
-            <div className="mt-2 flex items-center gap-x-4">
+            <div className="mt-2 flex items-center gap-x-3">
               {
                 social_Link.map((item) => {
                   return (
@@ -166,7 +166,7 @@ const Footer = () => {
                   return (
                     <li
                       key={item.title}
-                      className="flex items-center gap-x-3 pb-3 border-b border-gray-600"
+                      className="flex items-center gap-x-3 pb-2 border-b border-gray-600"
                     >
                       <span className="text-[1em] text-[#F0652B]">
                         {item.icon}

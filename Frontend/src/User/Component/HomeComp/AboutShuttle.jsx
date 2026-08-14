@@ -1,4 +1,5 @@
 import { GoCheckCircleFill } from "react-icons/go";
+import { MdOutlineSentimentSatisfied } from "react-icons/md";
 import { NavLink } from 'react-router-dom'
 
 const AboutShuttle = () => {
@@ -34,14 +35,15 @@ const AboutShuttle = () => {
     return (
         <>
             <section className="grid grid-cols-1 xl:grid-cols-2 justify-items-center px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-24 py-10 gap-10 w-full min-h-100">
-                <div className="flex flex-col items-start gap-y-4">
+                {/* Left Side */}
+                <div className="flex flex-col items-start gap-y-3">
                     <span className="text-base font-bold text-[#F0652B]">
                         About Shuttle
                     </span>
                     <h1 className="text-3xl lg:text-4xl font-bold">
                         More Than 25 Years We Provide Bus Charter Service For You
                     </h1>
-                    <p className="text-light text-[0.9em]">
+                    <p className="text-light text-[0.91em]">
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
                     </p>
                     <div className="grid grid-cols-1 sm:grid-cols-2 mt-5 gap-x-14 gap-y-3">
@@ -63,11 +65,13 @@ const AboutShuttle = () => {
                         }
                     </div>
                     <NavLink to="/about-us">
-                        <button className="mt-8 rounded-full px-7 py-3 text-sm font-semibold">
+                        <button className="mt-6 rounded-full px-7 py-3 text-sm font-semibold">
                             More About
                         </button>
                     </NavLink>
                 </div>
+
+                {/* Rigth Side */}
                 <div className="relative w-full overflow-hidden">
                     <img
                         className="w-full xl:w-100 h-full object-cover rounded-xl"
@@ -75,11 +79,25 @@ const AboutShuttle = () => {
                         alt="Bus travel"
                     />
 
-                    <div className=" absolute bottom-0 left-0 flex items-end p-2">
-                        <div className="min-w-30 py-14 rounded-2xl bg-white">
+                    <div className="absolute bottom-4 left-2 md:left-4 flex items-end">
+                        <div className="flex items-start px-3 py-4 gap-2 rounded-lg text-gray-800 bg-white">
+                            <span className="text-[2.2em] text-[#F0652B]">
+                                <MdOutlineSentimentSatisfied />
+                            </span>
+                            <div className="flex flex-col gap-y-1">
+                                <div className="flex items-center gap-x-1">
+                                    <h1 className="text-[1.5em] font-bold">
+                                        25
+                                    </h1>
+                                    <span className="text-xl font-semibold text-[#F0652B]">+</span>
+                                </div>
+                                <span className="text-[0.9em] font-medium text-gray-400">
+                                    Years Experience
+                                </span>
+                            </div>
                         </div>
                     </div>
-                    <div className="absolute top-0 right-0 mt-10 md:mt-20 xl:mt-10 w-40 md:w-80 xl:w-55 h-1/2">
+                    <div className="absolute top-0 right-0 mt-7 md:mt-20 xl:mt-10 w-36 md:w-80 xl:w-55 h-1/2">
                         <img
                             className="w-full object-cover rounded-xl border-8 border-white"
                             src="/Image/man-wearing-a-protective.jpg"
