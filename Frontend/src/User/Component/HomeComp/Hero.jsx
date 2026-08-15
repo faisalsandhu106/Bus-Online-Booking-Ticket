@@ -1,3 +1,4 @@
+import BookingForm from "./BookingForm"
 
 const Hero = () => {
     return (
@@ -36,6 +37,9 @@ const Hero = () => {
                         </button>
                     </div>
                 </div>
+
+                {/* Booking Form */}
+                <BookingForm />
             </section>
         </>
     )

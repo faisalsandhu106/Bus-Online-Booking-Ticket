@@ -34,7 +34,7 @@ const AboutShuttle = () => {
 
     return (
         <>
-            <section className="grid grid-cols-1 xl:grid-cols-2 justify-items-center px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-24 py-10 gap-10 w-full min-h-100">
+            <section className="grid grid-cols-1 xl:grid-cols-2 justify-items-center px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-24 pt-10 sm:pt-14 xl:pt-16 gap-10 w-full min-h-100">
                 {/* Left Side */}
                 <div className="flex flex-col items-start gap-y-3">
                     <span className="text-base font-bold text-[#F0652B]">

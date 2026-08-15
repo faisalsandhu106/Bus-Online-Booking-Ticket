@@ -3,7 +3,7 @@ import BusCollectionCard from "./BusCollectionCard"
 const BusCollection = () => {
     return (
         <>
-            <section className='px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-24 py-16 w-full h-auto overflow-hidden'>
+            <section className='px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-24 pt-10 sm:pt-12 xl:pt-16 pb-2 w-full h-auto overflow-hidden'>
                 <div className="flex flex-col items-center gap-y-2 text-center">
                     <span className="text-base font-bold text-[#F0652B]">
                         Our Bus

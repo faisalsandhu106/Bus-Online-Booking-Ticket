@@ -30,7 +30,7 @@ const WhyChoose = () => {
     ];
 
     return (
-        <section className="grid grid-cols-1 xl:grid-cols-2 justify-items-center w-full h-auto">
+        <section className="grid grid-cols-1 xl:grid-cols-2 justify-items-center pt-10 sm:pt-14 xl:pt-16 w-full h-auto">
             {/* Left Side */}
             <div className="w-full h-auto">
                 <img
@@ -41,7 +41,7 @@ const WhyChoose = () => {
             </div>
 
             {/* Rigth Side */}
-            <div className="flex flex-col items-start justify-center gap-y-4 px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-8 py-14 w-full text-white bg-black">
+            <div className="flex flex-col items-start justify-center gap-y-4 px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-28 py-14 w-full text-white bg-black">
                 <span className="text-base font-bold text-[#F0652B]">
                     Why Choose Us
                 </span>

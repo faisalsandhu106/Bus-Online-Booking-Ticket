@@ -87,7 +87,7 @@ export default function Testimonial() {
 
                             {/* Customer */}
                             <div className="flex items-center gap-x-2 mt-6 border-t border-gray-200 pt-4">
-                                <div className="flex items-center w-14 h-14 rounded-full overflow-hidden">
+                                <div className="flex items-center w-12 h-12 rounded-full overflow-hidden">
                                     <img
                                         className="w-full h-auto bg-center scale-150"
                                         src={testimonial.imgUrl}

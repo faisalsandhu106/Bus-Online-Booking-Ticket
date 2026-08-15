@@ -1,5 +1,4 @@
 import AboutShuttle from "../Component/HomeComp/AboutShuttle"
-import BusCollection from "../Component/HomeComp/BusCollection"
 import ClientReview from "../Component/HomeComp/ClientReview"
 import Hero from "../Component/HomeComp/Hero"
 import OurServices from "../Component/HomeComp/OurServices"
@@ -9,10 +8,11 @@ const Home = () => {
   return (
     <>
       <Hero />
-      <AboutShuttle />
+      <div className="mt-130 md:mt-100 lg:mt-60">
+        <AboutShuttle />
+      </div>
       <WhyChoose />
       <OurServices />
-      <BusCollection />
       <ClientReview />
     </>
   )

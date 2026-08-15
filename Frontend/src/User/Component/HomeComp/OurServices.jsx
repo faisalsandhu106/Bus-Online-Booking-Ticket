@@ -46,7 +46,7 @@ const OurServices = () => {
 
     return (
         <>
-            <section className="px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-24 py-16 w-full h-auto">
+            <section className="px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-24 pt-10 sm:pt-14 xl:pt-16 w-full h-auto">
                 <div className="flex flex-col items-center gap-y-2 text-center">
                     <span className="text-base font-bold text-[#F0652B]">
                         Our Services
@@ -65,7 +65,7 @@ const OurServices = () => {
                             return (
                                 <div
                                     key={title}
-                                    className="group relative isolate flex flex-col items-start gap-y-2 overflow-hidden rounded-lg border-2 px-4 py-8 sm:px-7 shadow-[var(--userCard-shadow)] border-[var(--user-card-borderColor)] transition-all duration-200 ease-in-out   after:absolute after:bottom-0 after:left-0 after:-z-10 after:h-0 after:w-full after:bg-[var(--button-bgColor)] after:content-[''] after:transition-all after:duration-500 after:ease-in-out hover:after:h-full"
+                                    className="user-card group relative isolate flex flex-col items-start gap-y-2 overflow-hidden rounded-lg px-4 py-8 sm:px-7  transition-all duration-200 ease-in-out after:absolute after:bottom-0 after:left-0 after:-z-10 after:h-0 after:w-full after:bg-[var(--button-bgColor)] after:content-[''] after:transition-all after:duration-500 after:ease-in-out hover:after:h-full"
                                 >
                                     <span className="text-4xl text-[#F0652B] transition-colors duration-300 group-hover:text-white">
                                         {icon}

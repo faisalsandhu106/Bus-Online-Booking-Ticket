@@ -3,8 +3,8 @@ import Testimonial from "./Testimonial"
 const ClientReview = () => {
     return (
         <>
-            <section className=" py-14 w-full h-auto overflow-hidden">
-                <div className="relative w-full h-[400px] xl:h-[500px] overflow-hidden">
+            <section className="pt-10 sm:pt-16 pb-10 w-full h-auto overflow-hidden">
+                <div className="relative w-full h-[400px] xl:h-[450px] overflow-hidden">
                     <img
                         className="w-full h-full object-cover"
                         src="/Image/client-review-img.jpg"

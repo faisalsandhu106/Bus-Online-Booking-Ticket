@@ -49,8 +49,7 @@ const BusCollectionCard = () => {
                             alt={bus.name}
                         />
 
-                        <div className="flex flex-col items-center py-8 -mt-10 w-[85%] min-h-[320px] rounded-md shadow-md bg-white">
-
+                        <div className="flex flex-col items-center py-8 -mt-10 w-[85%] min-h-[320px] rounded-md shadow-md bg-white hover:shadow-xl hover:scale-[1.01] transition-all duration-300">
                             <div className="flex flex-col items-center pb-4 gap-y-6 border-b-2 border-gray-300">
                                 <h2 className="text-[1.4em] font-bold text-gray-800">
                                     {bus.name}

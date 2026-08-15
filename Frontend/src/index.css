@@ -10,10 +10,10 @@
   --button-bgColor: #F0652B;
   --user-card-borderColor: #e8e6e6;
   --userCard-backgroundColor: #FFFFFF;
+  --userCard-shadow: 1px 2px 15px 2px rgb(242, 241, 241);
   --accent-bg: rgba(170, 59, 255, 0.1);
   --accent-border: rgba(170, 59, 255, 0.5);
   --social-bg: rgba(244, 243, 236, 0.5);
-  --userCard-shadow: 1px 2px 15px 2px rgb(242, 241, 241);
   --shadow: rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
@@ -22,7 +22,7 @@
 
   font: 18px/130% var(--sans);
   letter-spacing: 0.18px;
-  color-scheme:'';
+  color-scheme: '';
   color: var(--text);
   background: var(--bg);
   font-synthesis: none;
@@ -45,6 +45,28 @@ button:hover {
   scale: 0.99;
 }
 
+input {
+  padding-block: 11px;
+  padding-inline: 8px;
+  border: 2px solid var(--user-card-borderColor);
+  color: var(--input-textColor);
+  background-color: var(--userCard-backgroundColor);
+  outline: none;
+  transition: border-color 0.1s, box-shadow 0.2s ease;
+
+  &:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 8px rgba(59, 130, 246, 0.5);
+
+  }
+}
+
 .text-light {
   color: #7a7a7a;
+}
+
+.user-card {
+  border: 2px solid var(--user-card-borderColor);
+  box-shadow: var(--userCard-shadow);
+  background-color: var(--bg);
 }

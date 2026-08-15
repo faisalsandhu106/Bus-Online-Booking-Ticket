@@ -68,8 +68,8 @@ const Header = () => {
           {/* Contact Number */}
           <div className="relative hidden xl:flex flex-col items-center justify-center w-48 h-full text-white bg-[#F0652B]">
             <div className="absolute top-0 -left-5 flex items-center w-fit h-full">
-              <span className="p-3 text-xl rounded-full bg-[#F0652B]">
-                <IoCallSharp className="animate-pulse" />
+              <span className="group p-3 text-xl rounded-full bg-[#F0652B]">
+                <IoCallSharp className="animate-pulse group-hover:animate-none" />
               </span>
             </div>
 
