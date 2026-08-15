@@ -1,9 +1,8 @@
-import { FaFacebookF } from "react-icons/fa"
 import { IoIosArrowForward } from "react-icons/io";
-import { IoCallSharp, IoLogoWhatsapp, IoLogoYoutube, IoMail } from "react-icons/io5"
+import { IoCallSharp, IoMail } from "react-icons/io5"
 import { FaLocationDot } from "react-icons/fa6";
 import { NavLink } from "react-router-dom"
-import { RiInstagramFill } from "react-icons/ri";
+import SocialLink from "./SocialLink";
 
 const Footer = () => {
 
@@ -21,33 +20,6 @@ const Footer = () => {
       behavior: "smooth"
     })
   };
-
-
-  //* Social Link Paths
-  //* =================
-  const social_Link = [
-    //* ====================
-    {
-      id: "0",
-      URL: "#",
-      icon: <FaFacebookF />
-    },
-    {
-      id: "1",
-      URL: "#",
-      icon: <RiInstagramFill />
-    },
-    {
-      id: "2",
-      URL: "https://wa.me/923040343547",
-      icon: <IoLogoWhatsapp />
-    },
-    {
-      id: "3",
-      URL: "#",
-      icon: <IoLogoYoutube />
-    }
-  ];
 
 
   //* Site Link Paths
@@ -110,20 +82,8 @@ const Footer = () => {
             <p className="text-[0.85em]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
             </p>
-            <div className="mt-2 flex items-center gap-x-3">
-              {
-                social_Link.map((item) => {
-                  return (
-                    <NavLink
-                      key={item.id}
-                      to="#"
-                      className="p-2 text-base rounded-lg text-white bg-[#F0652B] hover:scale-105 transition-all duration-150">
-                      {item.icon}
-                    </NavLink>
-                  )
-                })
-              }
-            </div>
+            
+            <SocialLink />
           </div>
 
           {/* Quick_Link */}
