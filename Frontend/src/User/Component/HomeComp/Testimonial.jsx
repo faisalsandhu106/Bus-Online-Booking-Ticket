@@ -73,7 +73,7 @@ export default function Testimonial() {
             >
                 {testimonials.map((testimonial, index) => (
                     <SwiperSlide key={index}>
-                        <div className="mb-2 flex flex-col rounded-xl bg-white p-5 shadow-md cursor-grab border border-gray-300">
+                        <div className="user-box mb-2 flex flex-col rounded-xl bg-white p-5 shadow-md cursor-grab border border-gray-300">
 
                             {/* Stars */}
                             <div className="mb-4 text-lg text-yellow-400">
@@ -81,12 +81,12 @@ export default function Testimonial() {
                             </div>
 
                             {/* Text */}
-                            <p className="flex-1 text-sm text-gray-600 sm:text-base">
+                            <p className="text-light flex-1 text-sm sm:text-base">
                                 {testimonial.text}
                             </p>
 
                             {/* Customer */}
-                            <div className="flex items-center gap-x-2 mt-6 border-t border-gray-200 pt-4">
+                            <div className="flex items-center gap-x-2 mt-6 border-t border-gray-300 pt-4">
                                 <div className="flex items-center w-12 h-12 rounded-full overflow-hidden">
                                     <img
                                         className="w-full h-auto bg-center scale-150"
@@ -95,11 +95,11 @@ export default function Testimonial() {
                                     />
                                 </div>
                                 <div>
-                                    <h3 className="font-semibold text-gray-900">
+                                    <h3 className="heading-theme font-semibold">
                                         {testimonial.name}
                                     </h3>
 
-                                    <p className="text-sm text-gray-500">
+                                    <p className="text-light text-sm">
                                         {testimonial.role}
                                     </p>
                                 </div>

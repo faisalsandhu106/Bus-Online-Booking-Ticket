@@ -7,13 +7,15 @@ import OurServices from "../Component/ServicesComp/OurServices"
 const Home = () => {
   return (
     <>
-      <Hero />
-      <div className="mt-130 md:mt-100 lg:mt-60">
-        <AboutShuttle />
-      </div>
-      <WhyChoose />
-      <OurServices />
-      <ClientReview />
+      <main>
+        <Hero />
+        <div className="mt-130 md:mt-100 lg:mt-60">
+          <AboutShuttle />
+        </div>
+        <WhyChoose />
+        <OurServices />
+        <ClientReview />
+      </main>
     </>
   )
 }

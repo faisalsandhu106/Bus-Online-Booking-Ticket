@@ -91,7 +91,7 @@ const GeneralQuestion = () => {
                         <h1 className="text-3xl lg:text-4xl font-bold">
                             General Questions
                         </h1>
-                        <p className="mt-1 text-light text-[0.91em]">
+                        <p className="text-light mt-1 text-[0.91em]">
                             Find quick answers to common questions about our shuttle services, including booking, routes, schedules, facilities, payments, cancellations, and your overall travel experience.
                         </p>
                         <NavLink to="/FAQs">
@@ -129,14 +129,15 @@ const GeneralQuestion = () => {
                     />
 
                     <div className="absolute bottom-4 left-2 md:left-4 flex items-end">
-                        <div className="flex flex-col p-4 gap-1 w- rounded-lg text-gray-800 bg-white">
+                        <div className="user-box flex flex-col p-4 gap-1 w- rounded-lg">
                             <h1 className="text-base font-bold">
                                 If You Need Help, Get Contact
                             </h1>
                             <NavLink
                                 to={'/contact-us'}
                                 className="group flex items-center gap-x-2 text-[0.8em] font-medium text-[#F0652B] hover:text-[#c34713] transition-all duration-200">
-                                View All <FaLongArrowAltRight size={16} className="group-hover:ml-1 transition-all duration-200" />
+                                View All
+                                <FaLongArrowAltRight size={16} className="mt-0.5 group-hover:translate-x-1.5 transition-all duration-200" />
                             </NavLink>
                         </div>
                     </div>

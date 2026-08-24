@@ -8,12 +8,13 @@ const Navbar = ({ setMenu }) => {
         { url: "/services", name: "Services" },
         { url: "/our-bus", name: "Our Bus" },
         { url: "/FAQs", name: "FAQs" },
+        { url: "/our-team", name: "Team" },
         { url: "/contact-us", name: "Contact Us" },
     ];
 
     return (
         <nav className="w-full">
-            <ul className="xl:flex items-center justify-center space-y-5 xl:space-y-0 gap-8">
+            <ul className="xl:flex items-center justify-center space-y-5 xl:space-y-0 gap-8 xl:gap-7">
                 {site_page.map(({ url, name }) => (
                     <li key={url}>
                         <NavLink

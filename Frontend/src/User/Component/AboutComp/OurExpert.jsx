@@ -38,13 +38,13 @@ const OurExpert = () => {
                     <span className="text-base font-bold text-[#F0652B]">
                         Our Team
                     </span>
-                    <h1 className="text-3xl lg:text-4xl font-bold">
+                    <h1 className="text-3xl font-bold">
                         Our Expert Team
                     </h1>
                     <p className="mt-1 text-light text-[0.91em]">
                        Our experienced team is dedicated to making your shuttle journey simple, comfortable, and reliable. From booking assistance to travel support, we work together to provide a smooth experience for every passenger.
                     </p>
-                    <NavLink to="/about-us/team">
+                    <NavLink to="/our-team">
                         <button className="mt-6 rounded-full px-7 py-3 text-sm font-semibold">
                             Show All Team
                         </button>

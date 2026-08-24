@@ -4,6 +4,7 @@ import { RiCloseLargeFill } from "react-icons/ri";
 import { useEffect, useState } from "react";
 import Navbar from "./Navbar";
 import { AnimatePresence, motion } from "framer-motion";
+import ThemeComp from "../../Common/ThemeComp";
 
 const Header = () => {
 
@@ -52,8 +53,8 @@ const Header = () => {
           duration: 0.3,
           ease: "easeInOut"
         }}
-        className="fixed top-0 left-0 z-30 px-2 md:px-12 xl:px-20 py-4 w-full h-auto">
-        <div className="flex items-center justify-between px-5 xl:px-0 xl:pl-4 w-full h-16 xl:h-18 rounded-lg shadow-sm bg-white overflow-hidden">
+        className="fixed top-0 left-0 z-30 px-2 md:px-12 xl:px-16 2xl:px-20 py-4 w-full h-auto">
+        <div className="user-box flex items-center justify-between px-5 xl:px-0 xl:pl-4 w-full h-16 xl:h-18 rounded-lg shadow-sm overflow-hidden">
           {/* Site Logo */}
           <img
             className="w-28 md:w-32 xl:w-36 h-auto"
@@ -67,9 +68,10 @@ const Header = () => {
 
           {/* Contact Number */}
           <div className="relative hidden xl:flex flex-col items-center justify-center w-48 h-full text-white bg-[#F0652B]">
-            <div className="absolute top-0 -left-5 flex items-center w-fit h-full">
-              <span className="group p-3 text-lg rounded-full bg-[#F0652B]">
-                <IoCallSharp className="animate-pulse group-hover:animate-none" />
+            <div className="absolute top-0 -left-7 flex items-center w-fit h-full">
+              <span className="user-box group p-1  text-lg rounded-full bg-[#F0652B">
+                {/* <IoCallSharp className="animate-pulse group-hover:animate-none" /> */}
+                <ThemeComp />
               </span>
             </div>
 
@@ -96,7 +98,7 @@ const Header = () => {
             animate={{ x: 0 }}
             exit={{ x: -400 }}
             transition={{ duration: 0.6, ease: [0.6, 0.2, 0.2, 1] }}
-            className="fixed top-0 left-0 z-30 px-6 py-8 w-[90%] sm:w-80 h-screen bg-white xl:hidden">
+            className="user-box fixed top-0 left-0 z-30 px-6 py-8 w-[90%] sm:w-80 h-screen xl:hidden">
             <div className="flex items-center justify-between">
               <img
                 className="w-32 h-auto"

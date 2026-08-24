@@ -1,6 +1,23 @@
 @import "tailwindcss";
 
 :root {
+  --text-Color: #111;
+  --heading-theme: #374151;
+  --textColor-light: #7a7a7a;
+  --userbackground-Color: #F8FAFC;
+  --adminbackground-Color: #F5F6FA;
+  --adminbackground-Sidebar: #F4F7FB;
+  --navLink-backColor: #6c6c6c;
+  --userCard-backgroundColor: #FFFFFF;
+  --userCard-borderColor: #f0efef;
+  --userCard-shadow: 1px 2px 15px 2px rgba(209, 208, 208, 0.848);
+  --adminCard-backgroundColor: #FFFFFF;
+  --adminCard-borderColor: #dedddd;
+  --adminCard-shadow: 0.5px 2px 10px 0.5px rgba(209, 208, 208, 0.478);
+  --active-button: #E5E7EB;
+  --social-icon: #f7f5f5;
+
+  /* --------------------------------------- */
   --text: #111;
   --text-h: #08060d;
   --bg: #fff;
@@ -8,7 +25,6 @@
   --code-bg: #f4f3ec;
   --accent: #aa3bff;
   --button-bgColor: #F0652B;
-  --user-card-borderColor: #f0efef;
   --userCard-backgroundColor: #FFFFFF;
   --userCard-shadow: 1px 2px 15px 2px rgb(242, 241, 241);
   --accent-bg: rgba(170, 59, 255, 0.1);
@@ -29,6 +45,35 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+}
+
+[data-theme="dark"] {
+  --text-Color: #F3F4F6;
+  --heading-theme: #e8e5e5;
+  --textColor-light: #bababa;
+  --userbackground-Color: #0A0A0A;
+  --adminbackground-Color: #1F2A3D;
+  --adminbackground-Sidebar: #1A2537;
+  --navLink-backColor: #dcdbdb;
+  --userCard-backgroundColor: #171717;
+  --userCard-borderColor: #2d2d2d;
+  --userCard-shadow: 1px 2px 15px 2px rgb(7, 6, 6);
+  --adminCard-backgroundColor: #29364b;
+  --adminCard-borderColor: #5c5c5c;
+  --adminCard-shadow: 0.5px 2px 10px 0.5px rgba(32, 28, 51, 0.753);
+  --active-button: #36445b;
+  --social-icon: #2d2d2d;
+}
+
+*{
+  scroll-behavior: smooth;
+}
+
+body{
+  
+  color: var(--text-Color);
+  background-color: var(--userbackground-Color);
 }
 
 
@@ -37,36 +82,50 @@ button {
   user-select: none;
   cursor: pointer;
   background-color: var(--button-bgColor);
-  transition: 0.2s ease-in-out;
+  transition: 0.2s ease;
 }
 
 button:hover {
   background-color: #d1531e;
-  scale: 0.99;
+}
+
+.heading-theme {
+  color: var(--heading-theme);
 }
 
 .text-light {
-  color: #7a7a7a;
+  color: var(--textColor-light);
+}
+
+.user-card {
+  border: 2px solid var(--userCard-borderColor);
+  box-shadow: var(--userCard-shadow);
+  background-color: var(--userCard-backgroundColor);
+}
+
+.user-box {
+  background-color: var(--userCard-backgroundColor);
 }
 
 .user-label {
   font-size: 15px;
   font-weight: 500;
+  color: var(--heading-theme);
 }
 
 .user-input {
   padding-block: 12px;
   padding-inline: 8px;
   border-radius: 5px;
-  border: 2px solid var(--user-card-borderColor);
-  color: var(--input-textColor);
-  background-color: var(--userCard-backgroundColor);
+  border: 2px solid var(--userCard-borderColor);
+  color: var(--textColor-light);
+  background-color: var(--userbackground-Color);
   outline: none;
-  transition: border-color 0.1s, box-shadow 0.2s ease;
-
+  
   &:focus {
-    border-color: #efb099;
+    border-color: #ef9271;
     box-shadow: 0 0 5px rgba(244, 95, 40, 0.5);
+    transition: border-color 0.1s, box-shadow 0.2s ease;
   }
 }
 
@@ -76,11 +135,4 @@ button:hover {
   font-size: 15.5px;
   font-weight: 400;
   text-transform: capitalize;
-}
-
-
-.user-card {
-  border: 2px solid var(--user-card-borderColor);
-  box-shadow: var(--userCard-shadow);
-  background-color: var(--bg);
 }

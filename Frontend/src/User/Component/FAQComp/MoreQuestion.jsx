@@ -135,7 +135,7 @@ const MoreQuestion = () => {
             <section className="grid grid-cols-1 lg:grid-cols-2 justify-items-center px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-24 mt-10 sm:mt-12 lg:mt-16 xl:mt-20 pb-16 gap-14 lg:gap-12 xl:gap-14 w-full h-auto">
                 {/* Facilitie FAQ */}
                 <div className="flex flex-col gap-5 w-full">
-                    <h1 className="text-xl font-bold text-gray-800">
+                    <h1 className="heading-theme text-xl font-bold">
                         Facilities Questions
                     </h1>
                     <ul className="flex h-auto w-full flex-col gap-y-3">
@@ -149,7 +149,7 @@ const MoreQuestion = () => {
                                 >
                                     {/* Question */}
                                     <div className="flex w-full items-center justify-between gap-x-3">
-                                        <h3 className="text-sm font-bold text-gray-600">
+                                        <h3 className="heading-theme text-sm font-bold">
                                             {item.question}
                                         </h3>
 
@@ -175,7 +175,7 @@ const MoreQuestion = () => {
                                         }}
                                         className="overflow-hidden"
                                     >
-                                        <p className="text-[0.8em] sm:text-[0.85em] leading-5 text-gray-500">
+                                        <p className="text-light text-[0.8em] sm:text-[0.85em] leading-5.5">
                                             {item.answer}
                                         </p>
                                     </motion.div>
@@ -187,7 +187,7 @@ const MoreQuestion = () => {
 
                 {/* Payment FAQ */}
                 <div className="flex flex-col gap-5 w-full">
-                    <h1 className="text-xl font-bold text-gray-800">
+                    <h1 className="heading-theme text-xl font-bold">
                         Payment Questions
                     </h1>
                     <ul className="flex h-auto w-full flex-col gap-y-3">
@@ -201,7 +201,7 @@ const MoreQuestion = () => {
                                 >
                                     {/* Question */}
                                     <div className="flex w-full items-center justify-between gap-x-3">
-                                        <h3 className="text-sm font-bold text-gray-600">
+                                        <h3 className="heading-theme text-sm font-bold">
                                             {item.question}
                                         </h3>
 
@@ -227,7 +227,7 @@ const MoreQuestion = () => {
                                         }}
                                         className="overflow-hidden"
                                     >
-                                        <p className="text-[0.8em] sm:text-[0.85em] leading-5 text-gray-500">
+                                        <p className="text-light text-[0.8em] sm:text-[0.85em] leading-5.5">
                                             {item.answer}
                                         </p>
                                     </motion.div>

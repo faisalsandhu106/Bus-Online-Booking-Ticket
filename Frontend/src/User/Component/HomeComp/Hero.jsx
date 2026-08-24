@@ -10,31 +10,35 @@ const Hero = () => {
                     alt="Bus travel"
                 />
                 <div className="relative z-10 flex h-full items-center xl:pt-20 px-3 md:px-12 xl:px-20 text-white bg-black/40">
-                    <div className="w-fit h-auto">
+                    <div className="h-auto w-fit">
                         <div className="flex flex-col gap-y-1 text-3xl md:text-4xl lg:text-5xl font-bold">
                             <div>
-                                <h1>
-                                    We Are Best
-                                </h1>
+                                <h1>Travel With Comfort</h1>
                             </div>
+
                             <div>
                                 <h1>
-                                    <span className="text-[#F0652B]">Bus Charter</span> Service
+                                    <span className="text-[#F0652B]">Reliable</span> Service
                                 </h1>
                             </div>
+
                             <div>
-                                <h1>
-                                    In The World
-                                </h1>
+                                <h1>For Every Journey</h1>
                             </div>
                         </div>
 
-                        <p className="mt-4 md:w-125 xl:w-1/2 text-[0.96em]">
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam placeat culpa quidem tenetur nam unde perferendis omnis quia.
+                        <p className="mt-4 text-[0.96em] md:w-125 xl:w-1/2">
+                            Enjoy safe, comfortable, and reliable transportation with our
+                            professional shuttle services. Book your journey online, choose your
+                            preferred schedule and seat, and travel with confidence from departure
+                            to arrival.
                         </p>
-                        <button className="mt-8 rounded-3xl px-7 py-3 text-base font-semibold">
-                            Get Started
-                        </button>
+
+                        <a href="#form">
+                            <button className="mt-8 rounded-3xl px-7 py-3 text-base font-semibold">
+                                Get Started
+                            </button>
+                        </a>
                     </div>
                 </div>
 

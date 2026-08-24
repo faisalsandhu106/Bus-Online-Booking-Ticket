@@ -29,6 +29,21 @@ const times = [
     { value: "21:00", label: "09:00 PM" },
 ];
 
+const dates = Array.from({ length: 30 }, (_, index) => {
+    const date = new Date();
+    date.setDate(date.getDate() + index);
+
+    return {
+        value: date.toISOString().split("T")[0],
+        label: date.toLocaleDateString("en-US", {
+            weekday: "short",
+            year: "numeric",
+            month: "short",
+            day: "numeric",
+        }),
+    };
+});
+
 const seats = Array.from({ length: 10 }, (_, index) => ({
     value: String(index + 1),
     label: `Seat ${index + 1}`,
@@ -57,7 +72,7 @@ function SelectField({
         <div>
             <label
                 htmlFor={name}
-                className="mb-2 block text-sm font-bold text-[#111111]"
+                className="heading-theme mb-2 block text-sm font-bold"
             >
                 {label}
             </label>
@@ -66,7 +81,7 @@ function SelectField({
                 <select
                     id={name}
                     {...register(name, validation)}
-                    className={`h-[55px] w-full appearance-none rounded-[5px] border bg-white px-[15px] pr-11 text-sm outline-none transition focus:border-[#f45f28] focus:ring-4 focus:ring-[#f45f28]/10
+                    className={`user-input h-[55px] w-full appearance-none rounded-[5px] border px-[15px] pr-11 text-sm outline-none focus:border-[#f45f28] focus:ring-4 focus:ring-[#f45f28]/10
                     ${error
                             ? "border-red-400"
                             : "border-[#e5e5e5]"
@@ -94,15 +109,13 @@ function SelectField({
     );
 }
 
-export default function BookingForm() {
+const BookingForm = () => {
+
     const { register, handleSubmit, watch, reset, formState: { errors, isSubmitting, isSubmitSuccessful } } = useForm({
         defaultValues: { from: "", to: "", date: "", time: "", seat: "", }, mode: "onBlur",
     });
 
     const from = watch("from");
-
-    const today = new Date().toISOString().split("T")[0];
-
     const onSubmit = async (data) => {
         // Replace this with your API request.
         console.log("Booking data:", data);
@@ -127,11 +140,12 @@ export default function BookingForm() {
         return () => clearTimeout(timer);
     }, [isSubmitSuccessful, reset]);
 
+
     return (
-        <section className="relative min-h-auto px-3 pb-40 sm:px-7">
+        <section id="form" className="relative min-h-auto px-3 md:px-6 lg:px-10 xl:px-20 2xl:px-24">
             <form
                 onSubmit={handleSubmit(onSubmit)}
-                className="relative z-10 -mt-16 sm:-mt-6 mx-auto w-full max-w-[1180px] rounded-[11px] bg-white p-[28px_18px] shadow-[0_10px_28px_rgba(0,0,0,0.08)] sm:p-[35px_30px] lg:p-[43px_40px_39px]">
+                className="user-box relative z-10 -mt-10 xl:-mt-8 mx-auto w-full rounded-[11px] p-[28px_18px] shadow-[0_10px_28px_rgba(0,0,0,0.08)] sm:p-[35px_30px] lg:p-[43px_40px_39px]">
                 <div className="grid grid-cols-1 gap-y-5 gap-x-5 md:grid-cols-2 md:gap-y-6 lg:grid-cols-3">
                     {/* FROM */}
                     <SelectField
@@ -163,28 +177,17 @@ export default function BookingForm() {
                     />
 
                     {/* DATE */}
-                    <div>
-                        <label
-                            htmlFor="date"
-                            className="mb-2 block text-sm font-bold text-[#111111]">
-                            When
-                        </label>
-                        <input
-                            id="date"
-                            type="date"
-                            min={today}
-                            {...register("date", {
-                                required: "Please select a date.",
-                            })}
-                            className={`h-[55px] w-full rounded-[5px] border bg-white px-[15px] text-sm outline-none transition focus:border-[#f45f28] focus:ring-4 focus:ring-[#f45f28]/10
-                                    ${errors.date
-                                    ? "border-red-400"
-                                    : "border-[#e5e5e5]"
-                                }
-                                `} />
-
-                        <FieldError message={errors.date?.message} />
-                    </div>
+                    <SelectField
+                        label="When"
+                        name="date"
+                        register={register}
+                        error={errors.date}
+                        placeholder="Select Date"
+                        options={dates}
+                        validation={{
+                            required: "Please select a date.",
+                        }}
+                    />
 
                     {/* TIME */}
                     <SelectField
@@ -233,3 +236,5 @@ export default function BookingForm() {
         </section>
     );
 }
+
+export default BookingForm

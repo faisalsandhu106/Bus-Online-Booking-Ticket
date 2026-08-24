@@ -1,5 +1,6 @@
 import PageHeader from "../Common/PageHeader"
 import BusCollection from "../Component/HomeComp/BusCollection"
+import ClientReview from "../Component/HomeComp/ClientReview"
 import BookingSteps from "../Component/ServicesComp/BookingSteps"
 
 const OurBus = () => {
@@ -10,8 +11,11 @@ const OurBus = () => {
                 page="Our Bus"
                 description="Explore our range of comfortable, safe, and reliable shuttle buses designed to make every journey convenient and enjoyable. Our buses are maintained to high standards and equipped to provide passengers with a smooth travel experience. "
             />
-            <BusCollection />
-            <BookingSteps />
+            <main>
+                <BusCollection />
+                <ClientReview />
+                <BookingSteps />
+            </main>
         </>
     )
 }

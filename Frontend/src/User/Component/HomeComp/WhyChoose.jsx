@@ -41,24 +41,24 @@ const WhyChoose = () => {
             </div>
 
             {/* Rigth Side */}
-            <div className="flex flex-col items-start justify-center gap-y-4 px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-28 py-14 w-full text-white bg-black">
+            <div className="flex flex-col items-start justify-center gap-y-3 px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-28 py-14 w-full text-gray-100 bg-black">
                 <span className="text-base font-bold text-[#F0652B]">
                     Why Choose Us
                 </span>
 
-                <h1 className="text-3xl lg:text-4xl font-bold">
+                <h1 className="text-3xl xl:text-4xl font-bold">
                     We Are Experts In Bus Charter Service Company Since 1997
                 </h1>
 
-                <p className="text-[0.91em] text-gray-300">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                    sed do eiusmod tempor incididunt ut labore et dolore magna
-                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                    ullamco laboris nisi.
+                <p className="text-[0.91em] mt-1 text-gray-300">
+                    With years of experience in passenger transportation, we are committed to
+                    providing safe, comfortable, and reliable bus charter services. From
+                    convenient online booking to professional service and well-maintained
+                    vehicles, we make every journey simple, smooth, and stress-free.
                 </p>
 
                 {/* Counter Items */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 justify-items-start mt-7 gap-10 w-full h-auto">
+                <div className="grid grid-cols-1 sm:grid-cols-2 justify-items-start mt-8 gap-10 w-full h-auto">
                     {why_choose.map((item, index) => (
                         <div
                             key={index}
@@ -84,7 +84,7 @@ const WhyChoose = () => {
                                     <span className="text-xl font-semibold text-[#F0652B]">+</span>
                                 </div>
 
-                                <span className="text-[0.9em] font-medium text-gray-300">
+                                <span className="text-[0.9em] font-medium text-gray-400">
                                     {item.description}
                                 </span>
                             </div>

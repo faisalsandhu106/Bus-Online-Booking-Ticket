@@ -9,7 +9,7 @@ const GeneralQuestionList = ({ General_Question, isActive, onToggle }) => {
         >
             {/* Question */}
             <div className="flex w-full items-center justify-between gap-x-3">
-                <h3 className="text-sm font-bold text-gray-600">
+                <h3 className="heading-theme text-sm font-bold">
                     {General_Question.question}
                 </h3>
 
@@ -35,7 +35,7 @@ const GeneralQuestionList = ({ General_Question, isActive, onToggle }) => {
                 }}
                 className="overflow-hidden"
             >
-                <p className="text-[0.8em] sm:text-[0.85em] leading-5 text-gray-500">
+                <p className="text-light text-[0.8em] sm:text-[0.85em] leading-5.5">
                     {General_Question.answer}
                 </p>
             </motion.div>

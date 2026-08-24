@@ -15,7 +15,7 @@ const PageHeader = ({ img, page, description }) => {
                         <h1 className="text-[1.8em] font-bold">
                             {page}
                         </h1>
-                        <p className="mt-3 text-[0.9em] text-gray-100">
+                        <p className="mt-5 text-[0.9em] text-gray-100">
                             {description}
                         </p>
                     </div>

@@ -173,7 +173,7 @@ const Contact = () => {
                             <h1 className="text-3xl lg:text-4xl font-bold">
                                 Get In Touch
                             </h1>
-                            <p className="mt-1 text-[0.91em] text-gray-600">
+                            <p className="text-light mt-1 text-[0.91em]">
                                 Let’s connect! Have a question, idea, or just want to say hello? We’d love to hear from you. Reach out and let’s start a conversation.
                             </p>
                         </div>
@@ -193,10 +193,10 @@ const Contact = () => {
                                     </div>
 
                                     <div className="flex flex-col gap-y-1">
-                                        <h1 className="text-[0.98em] font-bold">
+                                        <h1 className="heading-theme text-[0.98em] font-bold">
                                             {item.title}
                                         </h1>
-                                        <span className="text-[0.8em] font-medium text-gray-400">
+                                        <span className="text-light text-[0.8em] font-medium">
                                             {item.description}
                                         </span>
                                     </div>
@@ -220,7 +220,6 @@ const Contact = () => {
             <div className="my-12 md:my-14 xl:mt-20">
                 <GeneralQuestion />
             </div>
-
         </>
     )
 }
