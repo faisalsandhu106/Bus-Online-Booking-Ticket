@@ -7,43 +7,43 @@ import { LuAlarmClockCheck } from "react-icons/lu";
 import { MdOutlineBookOnline } from "react-icons/md";
 import { BiSupport } from "react-icons/bi";
 
+//* Our Services
+//* ===========
+const Our_Services = [
+    {
+        icon: <AiOutlineSafety />,
+        title: "Safety Guarantee",
+        description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
+    },
+    {
+        icon: <MdOutlineDiscount />,
+        title: "Discount & Promo",
+        description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
+    },
+    {
+        icon: <SiLinuxprofessionalinstitute />,
+        title: "Professional Staff",
+        description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
+    },
+    {
+        icon: <LuAlarmClockCheck />,
+        title: "Schedule On Time",
+        description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
+    },
+    {
+        icon: <MdOutlineBookOnline />,
+        title: "Online Booking",
+        description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
+    },
+    {
+        icon: <BiSupport />,
+        title: "24/7 Support",
+        description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
+    },
+];
+
 
 const OurServices = () => {
-
-    const Our_Services = [
-        {
-            icon: <AiOutlineSafety />,
-            title: "Safety Guarantee",
-            description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
-        },
-        {
-            icon: <MdOutlineDiscount />,
-            title: "Discount & Promo",
-            description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
-        },
-        {
-            icon: <SiLinuxprofessionalinstitute />,
-            title: "Professional Staff",
-            description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
-        },
-        {
-            icon: <LuAlarmClockCheck />,
-            title: "Schedule On Time",
-            description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
-        },
-        {
-            icon: <MdOutlineBookOnline />,
-            title: "Online Booking",
-            description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
-        },
-        {
-            icon: <BiSupport />,
-            title: "24/7 Support",
-            description: "Lorem ipsum dolor sit amet, consectet adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore",
-        },
-    ];
-
-
     return (
         <>
             <section className="px-4 md:px-6 lg:px-10 xl:px-20 2xl:px-24 pt-10 sm:pt-14 xl:pt-16 w-full h-auto">
@@ -65,7 +65,7 @@ const OurServices = () => {
                             return (
                                 <div
                                     key={title}
-                                    className="user-card group relative isolate flex flex-col items-start gap-y-2 overflow-hidden rounded-lg px-4 py-8 sm:px-7  transition-all duration-200 ease-in-out after:absolute after:bottom-0 after:left-0 after:-z-10 after:h-0 after:w-full after:bg-[var(--button-bgColor)] after:content-[''] after:transition-all after:duration-500 after:ease-in-out hover:after:h-full"
+                                    className="user-card group relative isolate flex flex-col items-start gap-y-2 overflow-hidden rounded-lg px-4 py-8 sm:px-7 transition-all duration-200 ease-in-out after:absolute after:bottom-0 after:left-0 after:-z-10 after:h-0 after:w-full after:bg-[var(--button-bgColor)] after:content-[''] after:transition-all after:duration-500 after:ease-in-out hover:after:h-full"
                                 >
                                     <span className="text-4xl text-[#F0652B] transition-colors duration-300 group-hover:text-white">
                                         {icon}

@@ -52,12 +52,12 @@ const Header = () => {
           duration: 0.3,
           ease: "easeInOut"
         }}
-        className="fixed top-0 left-0 z-20 px-2 md:px-12 xl:px-20 py-4 w-full h-auto">
-        <div className="flex items-center justify-between px-5 xl:px-0 xl:pl-4 w-full h-16 xl:h-20 rounded-lg shadow-sm bg-white overflow-hidden">
+        className="fixed top-0 left-0 z-30 px-2 md:px-12 xl:px-20 py-4 w-full h-auto">
+        <div className="flex items-center justify-between px-5 xl:px-0 xl:pl-4 w-full h-16 xl:h-18 rounded-lg shadow-sm bg-white overflow-hidden">
           {/* Site Logo */}
           <img
             className="w-28 md:w-32 xl:w-36 h-auto"
-            src="./Image/logo-black-new-1024x260.png" alt="site-logo"
+            src="/Image/logo-black-new-1024x260.png" alt="site-logo"
           />
 
           {/* Navbar Links */}
@@ -68,7 +68,7 @@ const Header = () => {
           {/* Contact Number */}
           <div className="relative hidden xl:flex flex-col items-center justify-center w-48 h-full text-white bg-[#F0652B]">
             <div className="absolute top-0 -left-5 flex items-center w-fit h-full">
-              <span className="group p-3 text-xl rounded-full bg-[#F0652B]">
+              <span className="group p-3 text-lg rounded-full bg-[#F0652B]">
                 <IoCallSharp className="animate-pulse group-hover:animate-none" />
               </span>
             </div>

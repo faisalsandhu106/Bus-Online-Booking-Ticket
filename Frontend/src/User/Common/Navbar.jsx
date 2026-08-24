@@ -7,7 +7,7 @@ const Navbar = ({ setMenu }) => {
         { url: "/about-us", name: "About Us" },
         { url: "/services", name: "Services" },
         { url: "/our-bus", name: "Our Bus" },
-        { url: "/our-blog", name: "Blog" },
+        { url: "/FAQs", name: "FAQs" },
         { url: "/contact-us", name: "Contact Us" },
     ];
 

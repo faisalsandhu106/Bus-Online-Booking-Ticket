@@ -77,7 +77,7 @@ const Footer = () => {
           <div className="flex flex-col gap-y-4 w-full md:w-fit">
             <img
               className="w-40 md:w-44 xl:w-52 h-auto"
-              src="./Image/logo-white-footer.png" alt="site-logo"
+              src="/Image/logo-white-footer.png" alt="site-logo"
             />
             <p className="text-[0.85em]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
@@ -153,7 +153,7 @@ const Footer = () => {
               <p className="text-[0.85em]">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
               </p>
-              <form className="flex items-center justify-center w-fit rounded-sm overflow-hidden">
+              <form className="flex items-center justify-center mt-1 xl:mt-3 w-fit rounded-sm overflow-hidden">
                 <input
                   type="search"
                   placeholder="Enter Your Email"

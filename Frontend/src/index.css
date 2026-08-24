@@ -8,7 +8,7 @@
   --code-bg: #f4f3ec;
   --accent: #aa3bff;
   --button-bgColor: #F0652B;
-  --user-card-borderColor: #e8e6e6;
+  --user-card-borderColor: #f0efef;
   --userCard-backgroundColor: #FFFFFF;
   --userCard-shadow: 1px 2px 15px 2px rgb(242, 241, 241);
   --accent-bg: rgba(170, 59, 255, 0.1);
@@ -55,7 +55,7 @@ button:hover {
 }
 
 .user-input {
-  padding-block: 11px;
+  padding-block: 12px;
   padding-inline: 8px;
   border-radius: 5px;
   border: 2px solid var(--user-card-borderColor);

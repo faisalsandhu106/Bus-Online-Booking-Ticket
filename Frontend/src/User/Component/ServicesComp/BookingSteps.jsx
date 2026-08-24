@@ -38,7 +38,7 @@ const BookingSteps = () => {
 
     return (
         <>
-            <section className="px-4 sm:px-6 md:px-8 xl:px-20 2xl:px-28 py-12 sm:py-14 lg:py-16 w-full h-auto">
+            <section className="px-4 sm:px-6 md:px-8 xl:px-20 2xl:px-28 mt-12 sm:mt-14 lg:mt-16 xl:mt-20 w-full h-auto">
                 <div className="flex flex-col items-center gap-y-2 text-center">
                     <span className="text-base font-bold text-[#F0652B]">
                         How It Works
@@ -57,8 +57,8 @@ const BookingSteps = () => {
                             return (
                                 <div
                                     key={item.id}
-                                    className="user-card group flex flex-col items-center px-5 py-7 gap-y-4 w-full rounded-lg hover:scale-[1.01] transition-all duration-300">
-                                    <span className="flex items-center justify-center w-16 h-14 rounded-lg text-3xl text-white bg-[#F0652B] group-hover:text-orange-900 transition-all duration-300">
+                                    className="user-card group flex flex-col items-center px-5 py-7 gap-y-4 w-full rounded-lg transition-all duration-300">
+                                    <span className="flex items-center justify-center w-16 h-14 rounded-lg text-3xl text-white bg-[#F0652B] group-hover:bg-black group-hover:text-[#F0652B] transition-all duration-300">
                                         {item.icon}
                                     </span>
                                     <h1 className="text-[1.3em] sm:text-[1.25em] lg:text-[1.1em] font-bold text-center text-gray-700">
